@@ -1,0 +1,52 @@
+{
+ "updated": "2026-12-19T14:54:11+00:00",
+ "heartbeat": "2026-12-19T14:54:11+00:00",
+ "agents": {
+  "kartbahn": {
+   "state": "idle",
+   "since": "2026-11-26T18:36:49+00:00",
+   "text": "Wartet auf den nächsten Kartbahn-Chat.",
+   "lastDone": "2026-11-26T18:36:49+00:00"
+  },
+  "professor": {
+   "state": "idle",
+   "since": "2026-12-19T14:10:43+00:00",
+   "text": "0 Chats, 0 neue Themen",
+   "lastDone": "2026-12-19T14:10:43+00:00"
+  },
+  "autohaus": {
+   "state": "idle",
+   "since": "2026-12-19T14:11:35+00:00",
+   "text": "Seite ok, Fahrzeug-Sync seit 3 Tagen ohne Lauf",
+   "lastDone": "2026-12-19T14:11:35+00:00"
+  },
+  "berater": {
+   "state": "idle",
+   "since": "2026-12-19T14:11:57+00:00",
+   "text": "Bericht fertig: 1 Aufgabe, 1 Idee, 1 Rückfrage",
+   "lastDone": "2026-12-19T14:11:57+00:00"
+  },
+  "leadtracker": {
+   "state": "idle",
+   "since": "2026-12-19T14:10:50+00:00",
+   "text": "Seite ok, Wiedervorlagen überfällig",
+   "lastDone": "2026-12-19T14:10:50+00:00"
+  },
+  "chef": {
+   "state": "idle",
+   "since": "2026-12-19T14:11:45+00:00",
+   "text": "2 Agenten laufen verspätet, Rest gelb",
+   "lastDone": "2026-12-19T14:11:45+00:00"
+  },
+  "aufraeumen": {
+   "state": "idle",
+   "since": "2026-12-13T09:17:17+00:00",
+   "text": "Aufgeräumt, aber Speicher fast voll",
+   "lastDone": "2026-12-13T09:17:17+00:00"
+  }
+ },
+ "chat": {
+  "working": 0,
+  "lastActive": null
+ }
+}
