@@ -1,0 +1,52 @@
+{
+ "updated": "2026-12-11T22:59:44+00:00",
+ "heartbeat": "2026-12-11T22:59:44+00:00",
+ "agents": {
+  "kartbahn": {
+   "state": "idle",
+   "since": "2026-11-26T18:36:49+00:00",
+   "text": "Wartet auf den nächsten Kartbahn-Chat.",
+   "lastDone": "2026-11-26T18:36:49+00:00"
+  },
+  "professor": {
+   "state": "idle",
+   "since": "2026-12-11T21:21:45+00:00",
+   "text": "1 Thema notiert, 3 offene Aufgaben",
+   "lastDone": "2026-12-11T21:21:45+00:00"
+  },
+  "autohaus": {
+   "state": "idle",
+   "since": "2026-12-11T09:28:35+00:00",
+   "text": "Legt los …",
+   "lastDone": "2026-12-11T09:28:35+00:00"
+  },
+  "berater": {
+   "state": "idle",
+   "since": "2026-12-11T07:10:48+00:00",
+   "text": "Bericht fertig, 1 Idee, 1 Rückfrage",
+   "lastDone": "2026-12-11T07:10:48+00:00"
+  },
+  "leadtracker": {
+   "state": "idle",
+   "since": "2026-12-11T06:50:09+00:00",
+   "text": "10 Wiedervorlagen überfällig, Daten veraltet",
+   "lastDone": "2026-12-11T06:50:09+00:00"
+  },
+  "chef": {
+   "state": "idle",
+   "since": "2026-12-11T07:46:40+00:00",
+   "text": "1 Bericht ungenau, sonst grün-gelb",
+   "lastDone": "2026-12-11T07:46:40+00:00"
+  },
+  "aufraeumen": {
+   "state": "idle",
+   "since": "2026-12-06T09:27:49+00:00",
+   "text": "Sortiert, 1,8 GB Müll zur Prüfung, 6 Fragen",
+   "lastDone": "2026-12-06T09:27:49+00:00"
+  }
+ },
+ "chat": {
+  "working": 0,
+  "lastActive": null
+ }
+}
