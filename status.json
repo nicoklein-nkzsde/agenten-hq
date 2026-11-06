@@ -1,0 +1,52 @@
+{
+ "updated": "2026-12-25T22:14:23+00:00",
+ "heartbeat": "2026-12-25T22:14:23+00:00",
+ "agents": {
+  "kartbahn": {
+   "state": "idle",
+   "since": "2026-11-26T18:36:49+00:00",
+   "text": "Wartet auf den nächsten Kartbahn-Chat.",
+   "lastDone": "2026-11-26T18:36:49+00:00"
+  },
+  "professor": {
+   "state": "idle",
+   "since": "2026-12-25T21:12:09+00:00",
+   "text": "Ruhiger Tag notiert, 7 offene Aufgaben",
+   "lastDone": "2026-12-25T21:12:09+00:00"
+  },
+  "autohaus": {
+   "state": "idle",
+   "since": "2026-12-25T07:39:07+00:00",
+   "text": "Seite läuft; Fahrzeug-Abgleich älter als 24 h",
+   "lastDone": "2026-12-25T07:39:07+00:00"
+  },
+  "berater": {
+   "state": "idle",
+   "since": "2026-12-25T07:09:08+00:00",
+   "text": "Bericht fertig: Januar-Kontaktliste und 1 neue Idee",
+   "lastDone": "2026-12-25T07:09:08+00:00"
+  },
+  "leadtracker": {
+   "state": "idle",
+   "since": "2026-12-25T06:50:04+00:00",
+   "text": "Seite läuft. Heute Feiertag, Anrufe ab Januar",
+   "lastDone": "2026-12-25T06:50:04+00:00"
+  },
+  "chef": {
+   "state": "idle",
+   "since": "2026-12-25T13:26:48+00:00",
+   "text": "Team geprüft, Januar-Liste korrigiert",
+   "lastDone": "2026-12-25T13:26:48+00:00"
+  },
+  "aufraeumen": {
+   "state": "idle",
+   "since": "2026-12-20T15:11:57+00:00",
+   "text": "Fertig: 1 Installer in Müll, 5 Ordner sortiert",
+   "lastDone": "2026-12-13T09:17:17+00:00"
+  }
+ },
+ "chat": {
+  "working": 0,
+  "lastActive": null
+ }
+}
