@@ -1,0 +1,52 @@
+{
+ "updated": "2026-12-05T21:35:03+00:00",
+ "heartbeat": "2026-12-05T17:42:04+00:00",
+ "agents": {
+  "kartbahn": {
+   "state": "idle",
+   "since": "2026-11-26T18:36:49+00:00",
+   "text": "Wartet auf den nächsten Kartbahn-Chat.",
+   "lastDone": "2026-11-26T18:36:49+00:00"
+  },
+  "professor": {
+   "state": "idle",
+   "since": "2026-12-05T21:33:58+00:00",
+   "text": "Ruhiger Tag, 4 Berichte gelesen, 7 offene Punkte",
+   "lastDone": "2026-12-05T21:33:58+00:00"
+  },
+  "autohaus": {
+   "state": "idle",
+   "since": "2026-12-05T08:07:59+00:00",
+   "text": "Alles grün, nur HTTPS-Erzwingen noch aus",
+   "lastDone": "2026-12-05T08:07:59+00:00"
+  },
+  "berater": {
+   "state": "idle",
+   "since": "2026-12-05T08:04:20+00:00",
+   "text": "Bericht fertig: 1 Abschluss, 1 Angebots-Baustein, Messe",
+   "lastDone": "2026-12-05T08:04:20+00:00"
+  },
+  "leadtracker": {
+   "state": "idle",
+   "since": "2026-12-05T07:59:28+00:00",
+   "text": "Technik grün, 10 Wiedervorlagen überfällig",
+   "lastDone": "2026-12-05T07:59:28+00:00"
+  },
+  "chef": {
+   "state": "idle",
+   "since": "2026-12-05T08:08:22+00:00",
+   "text": "Alles gelaufen, Leadtracker hinkt hinterher",
+   "lastDone": "2026-12-05T08:08:22+00:00"
+  },
+  "aufraeumen": {
+   "state": "idle",
+   "since": "2026-11-29T09:15:52+00:00",
+   "text": "Aufgeräumt, 2 Fragen offen",
+   "lastDone": "2026-11-29T09:15:52+00:00"
+  }
+ },
+ "chat": {
+  "working": 0,
+  "lastActive": "2026-12-04T21:15:09+00:00"
+ }
+}
